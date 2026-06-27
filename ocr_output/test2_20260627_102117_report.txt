@@ -1,0 +1,72 @@
+OCR PERFORMANCE REPORT
+==============================================================
+Source image     : test2.png
+Processed at     : 2026-06-27 10:21:17
+Original size    : 405 x 814 px
+Otsu threshold   : 201.0
+Skew corrected   : 0.00 degrees
+--------------------------------------------------------------
+Total words seen : 61
+Accepted words   : 27  (confidence >= 40%)
+Rejected words   : 34
+Average confidence: 82.2%
+--------------------------------------------------------------
+EXTRACTED TEXT
+--------------------------------------------------------------
+002_esipsions_toms = 120000,
+002_emissions_chenge_percent= -6.5,
+‘s00p02_ernissions_tone= 30000,
+scope)_erniesions_tone= 180000,
+cerbon_Irdensiiy= 45.2,
+verqecsbie_energy_percest= €2.5,
+eneepy_usnge_rewh= 88000,
+eneegy_brinnsity= 210,
+foesl_tusi_deperdency_percent= 38,
+wales _usege_md= 490000,
+weter_inteneity= 620,
+‘weles_viress_eres_percent= 22,
+‘weste_jerersted_tone= 1200,
+‘waste _recycied_percuent= 68,
+weste_to_lendill_percent= 18,
+protected_sres_opermiions cows 1,
+lend_use_hectares= 180,
+inpsry_rete_wir= 1.2,
+empinyes_tamnover_ruin= 14,
+training_hours_per_empioyes= 18,
+employes _satietection_score= 74,
+Pay_99p_percend= 6,
+wornen_in_teedership_percent= 32,
+union_ocoversge_percent= 45,
+‘supply_chain_eudits_pescert= 68,
+Ghiid_isbor_incideste= 0,
+forced lsber vicistione= 0,
+--------------------------------------------------------------
+WORD-LEVEL CONFIDENCE
+--------------------------------------------------------------
+  -6.5,                 61%
+  30000,                77%
+  180000,               94%
+  45.2,                 91%
+  88000,                80%
+  210,                  91%
+  38,                   75%
+  490000,               87%
+  620,                  92%
+  22,                   93%
+  1200,                 95%
+  68,                   71%
+  18,                   86%
+  1,                    94%
+  180,                  79%
+  1.2,                  69%
+  14,                   84%
+  18,                   83%
+  74,                   94%
+  6,                    57%
+  wornen_in_teedership_percent=  43%
+  32,                   83%
+  45,                   94%
+  68,                   75%
+  0,                    96%
+  forced                90%
+  0,                    86%
